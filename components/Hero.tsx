@@ -4,14 +4,14 @@ import { useState, useEffect } from "react";
 import { useLanguage } from "@/components/LanguageProvider";
 
 const ROLES = {
-  en: ["BIM Modeler.", "Plumbing Engineer.", "Product Designer.", "Minimalist.", "Cinephilia."],
-  vi: ["BIM Modeler.", "Kỹ sư Cấp thoát nước.", "Nhà thiết kế sản phẩm.", "Người yêu tối giản.", "Người yêu điện ảnh."],
+  en: ["MEP BIM Modeler.", "Plumbing Engineer.", "Product Designer.", "Minimalist.", "Cinephilia."],
+  vi: ["MEP BIM Modeler.", "Kỹ sư Cấp thoát nước.", "Nhà thiết kế sản phẩm.", "Người yêu tối giản.", "Người yêu điện ảnh."],
 };
 const TERMINAL_LINES = {
   en: [
   "> Initializing...",
   "> Loading profile: NGHIA_TRAN.engineer",
-  "> Expertise: BIM Modeling | Design & Calculation | Documentation",
+  "> Expertise: MEP BIM Modeling | Design & Calculation | Documentation",
   "> Status: Ready for transmission...",
   "",
   ],
