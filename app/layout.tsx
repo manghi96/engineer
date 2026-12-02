@@ -7,7 +7,7 @@ import "./globals.css";
 export const metadata: Metadata = {
   title: "Nghia Tran",
   description:
-    "Portfolio of Tran Minh Nghia — MEP BIM Modeler/Plumbing Engineer graduate from Ton Duc Thang University. Experienced in BIM modeling, Design & Calculation, and Documentation.",
+    "Portfolio of Tran Minh Nghia — MEP BIM Modeler/Plumbing Engineer graduate from Ton Duc Thang University. Experienced in MEP BIM modeling, Design & Calculation, and Documentation.",
   openGraph: {
     title: "Tran Minh Nghia",
     description: "MEP BIM Modeler | Plumbing Engineer | Ho Chi Minh City",
